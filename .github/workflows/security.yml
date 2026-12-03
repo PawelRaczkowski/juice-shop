@@ -4,7 +4,7 @@ name: Security scans
 
 on:
   push:
-    branches: [ main ]
+    branches: [ '**' ]     # każdy push na dowolną gałąź (w tym main)
   pull_request:
   workflow_dispatch:
 
